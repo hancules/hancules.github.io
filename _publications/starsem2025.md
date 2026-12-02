@@ -1,7 +1,7 @@
 ---
 title: "On the Distinctive Co-occurrence Characteristics of Antonymy"
 collection: publications
-category: manuscripts
+category: conferences
 permalink: /publications/starsem2025
 date: 2025-11-09
 paperurl: 'https://aclanthology.org/2025.starsem-1.10/'

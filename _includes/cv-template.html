@@ -126,6 +126,34 @@
   </div>
   {% endif %}
   
+  {% if cv.grants.size > 0 %}
+  <div class="cv-section">
+    <h2>Grants</h2>
+    <ul class="cv-list">
+      {% for item in cv.grants %}
+      <li class="cv-item">
+        <div class="cv-item-header"><div class="cv-item-title">{{ item.title }}</div><div class="cv-item-date">{{ item.date }}</div></div>
+        <div class="cv-item-content"><div class="cv-item-subtitle">{{ item.organisation }}</div></div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
+  {% if cv.awards.size > 0 %}
+  <div class="cv-section">
+    <h2>Awards and Scholarships</h2>
+    <ul class="cv-list">
+      {% for item in cv.awards %}
+      <li class="cv-item">
+        <div class="cv-item-header"><div class="cv-item-title">{{ item.title }}</div><div class="cv-item-date">{{ item.date }}</div></div>
+        <div class="cv-item-content"><div class="cv-item-subtitle">{{ item.organisation }}</div></div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
   {% if cv.skills.size > 0 %}
   <!-- Skills -->
   <div class="cv-section">
@@ -208,7 +236,7 @@
       <li class="cv-item">
         <div class="cv-item-header">
           <div class="cv-item-title">{{ teaching.course }}</div>
-          <div class="cv-item-date">{{ teaching.date | slice: 0, 4 }}</div>
+          <div class="cv-item-date">{{ teaching.date }}</div>
         </div>
         <div class="cv-item-content">
           <div class="cv-item-subtitle">{{ teaching.institution }}</div>

@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "ZHIHAN CAO"
 title_separator          : "-"
 name                     : &name "Cao, Zhihan"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Zhihan Cao – Lexical Semantics and Computational Linguistics"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://hancules.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,11 +26,11 @@ author:
   avatar           : "profile.png"
   name             : "Zhihan Cao"
   pronouns         : # example: "she/her"  
-  bio              : "PhD candidate at Institute of Science Tokyo"
+  bio              : "JSPS Research Fellow (PD)"
   location         : # "Earth"
-  employer         : "Institute of Science Tokyo"
+  employer         : "The University of Tokyo"
   uri              : # URL
-  email            : "cao.z.c8a7@m.isct.ac.jp" 
+  email            : # See Contact on the homepage 
 
   # Academic websites
   academia         : # URL
@@ -48,7 +48,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "https://github.com/hancules"
+  github           : "hancules"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -87,6 +87,8 @@ publication_category:
     title: 'Journal Articles'    
   conferences:
     title: 'Conference Papers'
+  preprints:
+    title: 'Preprints'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
