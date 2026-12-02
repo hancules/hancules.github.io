@@ -7,18 +7,22 @@ redirect_from:
   - /about.html
 ---
 
-Hi there.
+Hi there!
+
 My name is Zhihan Cao (曹智涵), or Han for short.
 
-I am a PhD candidate in computational linguistics at the Institute of Science Tokyo.
+I am a lexical semanticist and a computational linguist.
 
-My main **research interest** lies in lexical semantics.
-To be more specific, I am interested in to what extent and how lexico-semantic relations (e.g. antonymy, hypernymy etc.) are learned by language models and represented in text.
-More broadly, I aim to explore the intersection between distributional semantics and structural semantics.
+My research primarily focuses on understanding word senses: how they manifest themselves statistically in corpora and how we can capture them computationally. 
+I also like to think about methodologies for evaluating linguistic knowledge in large language models.
 
-My current work mainly involves the construction of resources and metrics that enable solid analysis of lexico-semantic relation knowledge of LLMs.
-I also conduct corpus analysis regarding semantic relations.
+In particular, I am interested in:
+
+- **Lexical semantic relations:** how individual word senses are characterised by their relations to other senses, and how these relations emerge from individual word senses.
+- **Evaluation of linguistic knowledge in language models:** the extent to which language models acquire linguistic knowledge beyond surface-level corpus statistics.
+- **Computational lexicography and lexical resources:** how we can efficiently and accurately document word senses.
+
 
 Contact
 ===============
-Email: [cao.z.c8a7@m.isct.ac.jp](mailto:cao.z.c8a7@m.isct.ac.jp)
+Email: zhihancao [at] g.ecc.u-tokyo.ac.jp
